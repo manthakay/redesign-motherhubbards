@@ -92,7 +92,7 @@ h3 { font-size: 1.25rem; }
 .main-nav a:hover,
 .main-nav a[aria-current="page"],
 .main-nav li:focus-within > a {
-  background: var(--teal-dark);
+  background: var(--brown-mid);
   color: var(--white);
 }
 
@@ -103,7 +103,7 @@ h3 { font-size: 1.25rem; }
   top: 100%;
   left: 0;
   min-width: 100%;
-  background: var(--teal-dark);
+  background: var(--brown-mid);
   z-index: 10;
 }
 
