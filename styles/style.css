@@ -107,8 +107,10 @@ h3 { font-size: 1.25rem; }
   z-index: 10;
 }
 
-.main-nav li:hover > ul,
-.main-nav li:focus-within > ul { display: block; }
+/* .main-nav li:hover > ul,
+.main-nav li:focus-within > ul { display: block; } */
+
+.main-nav li.show ul { display: block; }
 
 .main-nav li ul a { white-space: nowrap; color: var(--white); }
 .main-nav li ul a:hover { background: var(--teal); }
