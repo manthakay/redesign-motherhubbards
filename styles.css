@@ -1,0 +1,243 @@
+/* ---------- Design tokens (pulled from the Wix theme) ---------- */
+:root {
+  --brown:      #645844;  /* body text, rules */
+  --brown-mid:  #826f52;
+  --tan:        #a69376;
+  --sand:       #d8d1c6;
+  --teal:       #37dddd;  /* links, buttons, accents */
+  --teal-dark:  #2fc4c6;
+  --white:      #ffffff;
+
+  /* The original heading font is a custom Wix upload ("handtimes").
+     Swap in your own font here once you pick one for the redesign. */
+  --font-heading: 'Bree Serif', serif;
+  --font-body:    "Basic", "Helvetica Neue", Arial, sans-serif;
+
+  --site-width: 980px;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--brown);
+  /* Original used a small tiled image; a flat color works offline */
+  background-image: url("../images/hub_background.png");
+  background-repeat: repeat;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--teal-dark); }
+a:hover { color: var(--brown); }
+
+h1, h2, h3 { font-family: var(--font-heading); font-weight: normal; margin: 0 0 .5em; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.25rem; }
+
+.container {
+  max-width: var(--site-width);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+
+/* ---------- Header ---------- */
+.site-header { background-image: url("../images/hub_background.png");
+  background-repeat: repeat; padding-top: 24px; }
+
+.header-top { position: relative; }
+.logo { width: 100%; max-width: 987px; }
+
+.login-link {
+  position: absolute;
+  top: 32px;
+  right: 8px;
+  color: var(--teal-dark);
+  text-decoration: none;
+}
+
+.header-rule {
+  border: 0;
+  border-top: 4px solid var(--brown);
+  margin: 12px 0 0;
+}
+
+/* ---------- Navigation (CSS-only dropdowns) ---------- */
+.main-nav ul { list-style: none; margin: 1rem; padding: 0; }
+
+.main-nav > ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.main-nav li { position: relative; }
+
+.main-nav a {
+  display: block;
+  padding: 8px 18px;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--brown);
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"],
+.main-nav li:focus-within > a {
+  background: var(--teal-dark);
+  color: var(--white);
+}
+
+/* Dropdown panel */
+.main-nav li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  background: var(--teal-dark);
+  z-index: 10;
+}
+
+.main-nav li:hover > ul,
+.main-nav li:focus-within > ul { display: block; }
+
+.main-nav li ul a { white-space: nowrap; color: var(--white); }
+.main-nav li ul a:hover { background: var(--teal); }
+
+/* ---------- Carousel ---------- */
+.carousel {
+  position: relative;
+  max-width: var(--site-width);
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--brown);
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform .6s ease;
+}
+
+.slide {
+  position: relative;
+  flex: 0 0 100%;
+  aspect-ratio: 980 / 338;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slide-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 10px 100px 10px 16px;
+  background: rgba(255, 255, 255, .7);
+  color: var(--brown);
+}
+.slide-caption h2 { font-size: 1rem; margin: 0; }
+.slide-caption p  { font-size: .85rem; margin: 0; }
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 64px;
+  border: 0;
+  background: rgba(0, 0, 0, .4);
+  color: var(--white);
+  font-size: 40px;
+  line-height: 1;
+  cursor: pointer;
+}
+.carousel-btn:hover { background: rgba(0, 0, 0, .7); }
+.carousel-btn.prev { left: 0; }
+.carousel-btn.next { right: 0; }
+
+.carousel-counter {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  margin: 0;
+  font-size: .75rem;
+  color: var(--brown);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track { transition: none; }
+}
+
+/* ---------- Main content ---------- */
+.about {
+  padding-top: 24px;
+  padding-bottom: 32px;
+  max-width: var(--site-width);
+}
+
+.tagline {
+  text-align: center;
+  margin-bottom: 1em;
+}
+
+.values { padding-left: 1.3em; }
+.values li { margin-bottom: .75em; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: rgba(43, 177, 179, .42);
+  padding: 16px 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 134px repeat(3, 1fr) 199px;
+  gap: 24px;
+  align-items: start;
+}
+
+.footer-photo { border-radius: 50%; width: 134px; height: 134px; object-fit: cover; }
+address { font-style: normal; }
+.footer-grid p { margin: 0 0 .75em; }
+
+.footer-actions { display: flex; flex-direction: column; gap: 12px; }
+
+.button {
+  display: inline-block;
+  padding: 8px 24px;
+  background: var(--brown);
+  border: 1px solid var(--brown);
+  color: var(--white);
+  text-align: center;
+  text-decoration: none;
+  letter-spacing: .1em;
+  transition: background .2s, color .2s;
+}
+.button:hover { background: var(--white); color: var(--brown); }
+
+.social { display: flex; gap: 7px; list-style: none; margin: 0; padding: 0; }
+.partner-logo { width: 195px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 800px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .main-nav a { font-size: 18px; padding: 8px 10px; }
+}
+
+@media (max-width: 520px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .slide { aspect-ratio: 4 / 3; }
+}
