@@ -39,8 +39,8 @@ body {
 }
 
 img { max-width: 100%; height: auto; display: block; }
-a { color: var(--teal-dark); }
-a:hover { color: var(--brown); }
+a { color: var(--brown); }
+a:hover { color: var(--white); }
 
 h1, h2, h3 { font-family: var(--font-heading); font-weight: normal; margin: 0 0 .5em; }
 h2 { font-size: 2rem; }
@@ -120,7 +120,7 @@ h3 { font-size: 1.25rem; }
 .main-nav li.show ul { display: block; }
 
 .main-nav li ul a { white-space: nowrap; color: var(--white); }
-.main-nav li ul a:hover { background: var(--teal); }
+.main-nav li ul a:hover { background: var(--tan); }
 
 /* ---------- Nav Assets ---------- */
 .dropdownlist { display: none; }
