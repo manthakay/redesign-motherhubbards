@@ -1,0 +1,19 @@
+/* ==========================================================
+   homepage.css
+   Homepage content outside the carousel and the redesign sections.
+   ========================================================== */
+
+/* ---------- Main content ---------- */
+.about {
+  padding-top: 24px;
+  padding-bottom: 32px;
+  max-width: var(--site-width);
+}
+
+.tagline {
+  text-align: center;
+  margin-bottom: 1em;
+}
+
+.values { padding-left: 1.3em; }
+.values li { margin-bottom: .75em; }

@@ -1,3 +1,9 @@
+/* ==========================================================
+   site-styles.css
+   Site-wide: tokens, base/text styles, header, nav, footer, buttons.
+   Load this FIRST; every other file depends on these tokens.
+   ========================================================== */
+
 /* ---------- Design tokens (pulled from the Wix theme) ---------- */
 :root {
   --brown:      #645844;  /* body text, rules */
@@ -135,89 +141,6 @@ h3 { font-size: 1.25rem; }
 
 .dropbtn[aria-expanded="true"] .chevron { transform: none; }
 
-/* ---------- Carousel ---------- */
-.carousel {
-  position: relative;
-  max-width: var(--site-width);
-  margin: 0 auto;
-  overflow: hidden;
-  background: var(--brown);
-}
-
-.carousel-track {
-  display: flex;
-  transition: transform .6s ease;
-}
-
-.slide {
-  position: relative;
-  flex: 0 0 100%;
-  aspect-ratio: 980 / 338;
-  color: var(--white);
-  text-decoration: none;
-}
-
-.slide img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.slide-caption {
-  position: absolute;
-  inset: auto 0 0 0;
-  padding: 10px 100px 10px 16px;
-  background: rgba(255, 255, 255, 0.886);
-  color: var(--brown);
-}
-.slide-caption h2 { font-size: 1rem; margin: 0; }
-.slide-caption p  { font-size: .85rem; margin: 0; }
-
-.carousel-btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 44px;
-  height: 64px;
-  border: 0;
-  background: rgba(0, 0, 0, .4);
-  color: var(--white);
-  font-size: 40px;
-  line-height: 1;
-  cursor: pointer;
-}
-.carousel-btn:hover { background: rgba(0, 0, 0, .7); }
-.carousel-btn.prev { left: 0; }
-.carousel-btn.next { right: 0; }
-
-.carousel-counter {
-  position: absolute;
-  right: 12px;
-  bottom: 10px;
-  margin: 0;
-  font-size: .75rem;
-  color: var(--brown);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .carousel-track { transition: none; }
-}
-
-/* ---------- Main content ---------- */
-.about {
-  padding-top: 24px;
-  padding-bottom: 32px;
-  max-width: var(--site-width);
-}
-
-.tagline {
-  text-align: center;
-  margin-bottom: 1em;
-}
-
-.values { padding-left: 1.3em; }
-.values li { margin-bottom: .75em; }
-
 /* ---------- Footer ---------- */
 .site-footer {
   background: rgba(43, 177, 179, .42);
@@ -261,5 +184,4 @@ address { font-style: normal; }
 
 @media (max-width: 520px) {
   .footer-grid { grid-template-columns: 1fr; }
-  .slide { aspect-ratio: 4 / 3; }
 }

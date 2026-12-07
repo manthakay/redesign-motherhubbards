@@ -1,0 +1,71 @@
+/* ==========================================================
+   homepage-redesign.css
+   New homepage sections: Donate, Food Pantry, Tool Share.
+   Relies on site-styles.css for tokens, type, links, .container, .button.
+   ========================================================== */
+
+/* Layout for the Donate / Pantry / Tool Share sections.
+   Relies on the main stylesheet for tokens, type, links, .container, .button, focus. */
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+section { padding: 2rem 0; border-bottom: 1px solid var(--sand); }
+section:last-child { border-bottom: 0; }
+
+/* Donate card */
+.donate-form {
+  border: 2px solid var(--brown);
+  background: #ffffff70; 
+  padding: 1.25rem;
+}
+.donate-form fieldset { border: 0; margin: 0; padding: 0; }
+.donate-form legend { font-family: var(--font-heading); font-size: 1.5rem; padding: 0; margin-bottom: .5rem; }
+.donate-form label { display: block; }
+.donate-form .custom { margin-top: .75rem; }
+.donate-form input[type="number"] {
+  width: 100%;
+  margin: .25rem 0 1rem;
+  padding: .5rem;
+  font: inherit;
+  border: 2px solid var(--brown);
+}
+.donate-form .button { width: 100%; }
+button.button { font: inherit; cursor: pointer; }
+
+.money { 
+  display: flex; 
+  align-items: center; 
+  gap: .25rem;
+}
+
+/* Images */
+.wide-img, .tall-img { width: 80%; object-fit: cover; background: var(--sand); }
+.wide-img { aspect-ratio: 5 / 2; margin: 1rem 0 1.5rem; }
+.tall-img { aspect-ratio: 3 / 4; }
+
+/* Pantry */
+.pantry { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+}
+.pantry h2 { text-align: center; }
+.pantry-info { display: flex; justify-content: space-between;  width: 100%; max-width: 800px;  }
+.pantry-info > p { padding-right: 2rem; border-right: 2px solid var(--brown); }
+.pantry-description { max-width: 500px; }
+.hours{
+  max-width: 500px;
+}
+.hours table { border-collapse: collapse; }
+.hours th, .hours td { text-align: left; font-weight: normal; padding: .2rem 1.5rem .2rem 0; }
+
+@media (max-width: 700px) {
+  .split, .pantry-info { grid-template-columns: 1fr; gap: 1.5rem; }
+  .pantry-info > p { border-right: 0; padding-right: 0; }
+  .pantry h2 { text-align: left; }
+}
