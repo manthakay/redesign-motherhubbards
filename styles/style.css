@@ -81,7 +81,8 @@ h3 { font-size: 1.25rem; }
 .main-nav li { position: relative; }
 
 .main-nav a {
-  display: block;
+  display: flex;
+  align-items: center;
   padding: 8px 18px;
   font-family: var(--font-heading);
   font-size: 1.25rem;
@@ -114,6 +115,25 @@ h3 { font-size: 1.25rem; }
 
 .main-nav li ul a { white-space: nowrap; color: var(--white); }
 .main-nav li ul a:hover { background: var(--teal); }
+
+/* ---------- Nav Assets ---------- */
+.dropdownlist { display: none; }
+.dropdownlist.show { display: block; }
+
+/* From Codepen Nurmuhammad - https://codepen.io/editor/deoro07/pen/01a23032-a17a-75f5-9c17-943d8e80c694 */
+.chevron {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: #313131;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.4;
+  transform: rotate(180deg);
+  transition: transform 200ms ease;
+}
+
+.dropbtn[aria-expanded="true"] .chevron { transform: none; }
 
 /* ---------- Carousel ---------- */
 .carousel {
