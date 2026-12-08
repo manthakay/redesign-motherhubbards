@@ -106,8 +106,8 @@
   width: 160px;
   min-height: 43px;
   margin-top: auto;
-  border-color: var(--teal);
-  background: var(--teal);
+  border-color: var(--brown-mid);
+  background: var(--brown-mid);
 }
 
 @media (max-width: 800px) {
