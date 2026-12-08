@@ -1,0 +1,142 @@
+/* Events page layout only.
+   Load site-styles.css before this file. Colors and base typography
+   come from the variables and defaults already defined there. */
+
+.events-page {
+  max-width: 960px;
+  margin: 12px auto 0;
+  padding: 28px 16px 36px;
+  border: 3px solid var(--brown);
+}
+
+.events-page__intro {
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.events-page__heading {
+  margin: 0 0 4px;
+  font-size: 3.25rem;
+  line-height: 1.1;
+}
+
+.events-page__intro p {
+  margin: 0;
+  line-height: 1.3;
+}
+
+.events-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 20px;
+}
+
+.event-card {
+  display: flex;
+  flex: 1 1 calc((100% - 40px) / 3);
+  flex-direction: column;
+  min-width: 0;
+  max-width: calc((100% - 40px) / 3);
+  border: 1px solid var(--tan);
+  background: var(--white);
+}
+
+.event-card__image {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.event-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 263px;
+  padding: 28px 32px 30px;
+}
+
+.event-card__title {
+  display: -webkit-box;
+  margin: 0 0 4px;
+  overflow: hidden;
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.event-card__title a {
+  color: var(--brown);
+  text-decoration: none;
+}
+
+.event-card__title a:hover {
+  text-decoration: underline;
+}
+
+.event-card__details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: var(--brown-mid);
+}
+
+.event-card__more {
+  margin-bottom: 28px;
+  color: var(--brown-mid);
+  text-decoration: underline;
+}
+
+/* Reuses the shared .button styles; only its card-specific size and accent
+   are set here. The shared hover treatment remains in site-styles.css. */
+.event-card__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  min-height: 43px;
+  margin-top: auto;
+  border-color: var(--teal);
+  background: var(--teal);
+}
+
+@media (max-width: 800px) {
+  .event-card {
+    flex-basis: calc((100% - 20px) / 2);
+    max-width: calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 520px) {
+  .events-page {
+    padding: 22px 12px 28px;
+  }
+
+  .events-page__heading {
+    font-size: 2.5rem;
+  }
+
+  .events-grid {
+    gap: 16px;
+  }
+
+  .event-card {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .event-card__content {
+    min-height: 245px;
+    padding: 24px;
+  }
+}
