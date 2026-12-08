@@ -29,15 +29,16 @@
   display: flex;
   flex-wrap: wrap;
   align-items: stretch;
+  justify-content: space-around;
   gap: 20px;
 }
 
 .event-card {
   display: flex;
-  flex: 1 1 calc((100% - 40px) / 3);
+  flex: 1 1 calc((100% - 100px) / 2);
   flex-direction: column;
   min-width: 0;
-  max-width: calc((100% - 40px) / 3);
+  max-width: calc((100% - 100px) / 2);
   border: 1px solid var(--tan);
   background: var(--white);
 }
