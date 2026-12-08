@@ -16,7 +16,7 @@
 
   /* The original heading font is a custom Wix upload ("handtimes").
      Swap in your own font here once you pick one for the redesign. */
-  --font-heading: 'Bree Serif', serif;
+  --font-heading: 'Special Elite', system-ui;
   --font-body:    "Basic", "Helvetica Neue", Arial, sans-serif;
 
   --site-width: 980px;
@@ -91,7 +91,7 @@ h3 { font-size: 1.25rem; }
   align-items: center;
   padding: 8px 18px;
   font-family: var(--font-heading);
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   color: var(--brown);
   text-decoration: none;
 }
