@@ -4,9 +4,9 @@
 
 .events-page {
   max-width: 960px;
-  margin: 12px auto 0;
+  margin: 12px auto 28px;
   padding: 28px 16px 36px;
-  border: 3px solid var(--brown);
+  border: 3px solid var(--brown) !important;
 }
 
 .events-page__intro {

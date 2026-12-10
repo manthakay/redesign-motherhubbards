@@ -14,9 +14,6 @@
   align-items: center;
 }
 
-section { padding: 2rem 0; border-bottom: 1px solid var(--sand); }
-section:last-child { border-bottom: 0; }
-
 /* Donate card */
 .donate-form {
   border: 2px solid var(--brown);
