@@ -11,10 +11,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Basic&family=Special+Elite&display=swap" rel="stylesheet">
   
-  <!-- Site styles -->
+  <!-- Site Styles -->
   <link rel="stylesheet" href="styles/site-styles.css">
   <link rel="stylesheet" href="styles/homepage/homepage.css">
-  <link rel="stylesheet" href="styles/homepage/carousel.css">
+  <link rel="stylesheet" href="styles/homepage/redesign.css">
 </head>
 <body>
 
@@ -36,103 +36,113 @@
           <li class="dropdown">
             <a class="dropbtn" href="#">About Us <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg></a>
             <ul class="dropdownlist">
-              <li><a href="partnerships.html">Partnerships</a></li>
+              <li><a href="about.html">Mission, Vision, Values</a></li>
+              <li><a href="#">Meet Our Team</a></li>
+              <li><a href="#">Partnerships</a></li>
             </ul>
           </li>
           <li class="dropdown">
             <a class="dropbtn" href="#">Programs <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg></a>  
             <ul class="dropdownlist">
-              <li><a href="foodpantry.html">Food Pantry</a></li>
+              <li><a href="programs.html">All Programs</a></li>
+              <li><a href="#">Food Pantry</a></li>
               <li><a href="cookingprograms.html">Cooking Programs</a></li>
-              <li><a href="communitygarden.html">Garden</a></li>
-              <li><a href="youth.html">Youth Programs</a></li>
-              <li><a href="hubtoolshare.html">Tool Share</a></li>
-              <li><a href="advocacy.html">Advocacy</a></li>
+              <li><a href="#">Garden</a></li>
+              <li><a href="#">Youth Programs</a></li>
+              <li><a href="#">Tool Share</a></li>
+              <li><a href="#">Advocacy</a></li>
             </ul>
           </li>
           <li class="dropdown">
             <a class="dropbtn" href="#">Get Involved <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg></a>
             <ul class="dropdownlist">
-              <li><a href="volunteer.html">Volunteer</a></li>
-              <li><a href="internships.html">Internships</a></li>
-              <li><a href="gardengala.html">Garden Gala</a></li>
-              <li><a href="cookbook.html">Cookbook</a></li>
+              <li><a href="#">Volunteer</a></li>
+              <li><a href="#">Internships</a></li>
+              <li><a href="#">Garden Gala</a></li>
+              <li><a href="#">Cookbook</a></li>
             </ul>
           </li>
           <li class="dropdown">
             <a class="dropbtn" href="#">Donate <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg></a>
             <ul class="dropdownlist">
-              <li><a href="legacy-fund.html">Legacy Fund</a></li>
-              <li><a href="harvest-team.html">Harvest Team</a></li>
-              <li><a href="endowment.html">Endowment</a></li>
-              <li><a href="supplies.html">Food Drives and Supplies</a></li>
-              <li><a href="financials.html">Financials</a></li>
+              <li><a href="#">Legacy Fund</a></li>
+              <li><a href="#">Harvest Team</a></li>
+              <li><a href="#">Endowment</a></li>
+              <li><a href="#">Food Drives and Supplies</a></li>
+              <li><a href="#">Financials</a></li>
             </ul>
           </li>
-          <li><a href="calendar.html">Calendar</a></li>
-          <li><a href="contact-us.html">Contact Us</a></li>
+          <li><a href="#">Calendar</a></li>
+          <li><a href="#">Contact Us</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <!-- ============ MAIN ============ -->
-  <main>
+  <main class="container">
 
-    <!-- Carousel (plain HTML/CSS/JS, no libraries; see carousel.js) -->
-    <section class="carousel" aria-roledescription="carousel" aria-label="Featured">
-      <div class="carousel-track">
+    <!-- Pantry -->
+    <section class="pantry" aria-labelledby="pantry-heading">
+      <h2 id="pantry-heading">Get What You Need From The Pantry</h2>
+      <img class="wide-img" src="images/vegetables_in_pantry.png" alt="Shelves of food at the Hub's Food Pantry">
 
-        <a class="slide" href="donate.html" aria-roledescription="slide" aria-label="1 of 3">
-          <img src="https://static.wixstatic.com/media/132845_7de43e269fdf46078d739f2b94a5f5e5~mv2.png" alt="Donate now">
-          <div class="slide-caption">
-            <h2>Donate now</h2>
-            <p>Donate now to support equitable access to nutritious food for our community.</p>
-          </div>
-        </a>
+      <div class="pantry-info">
+        <div class="pantry-description">
+          <p>The Hub's Food Pantry offers a variety of items including dry goods, produce, meat, and dairy.</p>
+          <a class="button" href="#">Learn More About the Pantry</a>
+        </div>
 
-        <a class="slide" href="cookbook.html" aria-roledescription="slide" aria-label="2 of 3">
-          <img src="https://static.wixstatic.com/media/132845_37b97fc409934850a8e30ab2d8c631c4~mv2.jpg" alt="Cooking Through the Seasons">
-          <div class="slide-caption">
-            <h2>Cooking Through the Seasons</h2>
-            <p>Check out the Hub's first cookbook</p>
-          </div>
-        </a>
-
-        <a class="slide" href="hubtoolshare.html" aria-roledescription="slide" aria-label="3 of 3">
-          <img src="https://static.wixstatic.com/media/132845_c160ec4554e34caf8af5c0f376997502~mv2.png" alt="Hub Tool Share">
-          <div class="slide-caption">
-            <h2>Hub Tool Share</h2>
-            <p>Our lending library of kitchen and garden tools is open to you</p>
-          </div>
-        </a>
-
+        <div class="hours">
+          <h3>Hours of Operation</h3>
+          <table>
+            <tbody>
+              <tr><th scope="row">Tuesday</th><td>12 pm – 6 pm</td></tr>
+              <tr><th scope="row">Wednesday</th><td>12 pm – 6 pm</td></tr>
+              <tr><th scope="row">Thursday</th><td>12 pm – 6 pm</td></tr>
+              <tr><th scope="row">Friday – Monday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
-
-      <button class="carousel-btn prev" type="button" aria-label="Previous slide">&#8249;</button>
-      <button class="carousel-btn next" type="button" aria-label="Next slide">&#8250;</button>
-      <p class="carousel-counter" aria-live="polite">1/3</p>
     </section>
 
-    <!-- Mission / Vision / Values -->
-    <section class="about container">
-      <h1 class="tagline">At the Hub, we believe that access to healthy food is a basic human right.</h1>
+    <!-- Tool share -->
+    <section class="split tools" aria-labelledby="tools-heading">
+      <img class="tall-img" src="images/garden_tools.jpg" alt="Garden tools available to borrow from the Tool Share">
+      <div class="text">
+        <h2 id="tools-heading">Need A Tool?</h2>
+        <p>With the tool share, community members can access the tools they need to try out a new skill, complete a seasonal task, or work on a special project.</p>
+        <a class="button" href="#">Access the Tool Share</a>
+      </div>
+    </section>
 
-      <h2>Mission</h2>
-      <p>Mother Hubbard's Cupboard works to increase access to nutritious food in ways that cultivate dignity, agency, and community.</p>
+        <!-- Donate -->
+    <section class="split" aria-labelledby="donate-heading">
+      <form class="card donate-form" action="#" method="get" id="donate-form">
+        <fieldset>
+          <legend id="donate-heading">Donate</legend>
 
-      <h2>Vision</h2>
-      <p>We envision a community where everyone has equitable access to nutritious food and all members of our community are valued and empowered to grow in ways that are meaningful to them.</p>
+          <div class="amounts">
+            <label><input type="radio" name="amount" value="50" checked><span>$50.00</span></label>
+            <label><input type="radio" name="amount" value="100"><span>$100.00</span></label>
+            <label><input type="radio" name="amount" value="250"><span>$250.00</span></label>
+          </div>
 
-      <h2>Values</h2>
-      <p>Mother Hubbard's Cupboard strives to fulfill its mission and vision while adhering to the following values:</p>
-      <ul class="values">
-        <li><strong>Community:</strong> Community is the heart of everything we do. When we garden, share skills, or eat together, we build ties that protect us from the isolation of poverty. We create welcoming spaces where everyone is treated with respect and where no one must face their challenges alone.</li>
-        <li><strong>Equity:</strong> We value equity and practice social justice by meeting people where they are, increasing access to resources, and facilitating connections to supportive networks.</li>
-        <li><strong>Justice:</strong> We believe that access to healthy nutritious food is a basic human right. We actively work to eliminate barriers by addressing both immediate needs and their root causes.</li>
-        <li><strong>Integrity:</strong> We cultivate an organizational culture of integrity, grounded in transparency, accountability, and reflection.</li>
-        <li><strong>Sustainability:</strong> Sustainability is vital to a healthy community. We value building sustainable programming, equitably supporting people, and responsibly stewarding our environment.</li>
-      </ul>
+          <label class="custom" for="custom-amount">Custom amount</label>
+          <div class="money">
+            <span aria-hidden="true">$</span>
+            <input id="custom-amount" type="number" inputmode="decimal" min="1" step="0.01" placeholder="0.00">
+          </div>
+
+          <button type="submit" class="button">Donate</button>
+        </fieldset>
+      </form>
+
+      <div class="text">
+        <h1>Your Donation Supports Equitable Access to Food.</h1>
+        <p>At the hub, we believe access to healthy food is a basic human right. When you donate, you help us feed families, start plants, and provide workshops to the Bloomington community.</p>
+      </div>
     </section>
 
   </main>
