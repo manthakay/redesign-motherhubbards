@@ -82,6 +82,7 @@
 
 .event-card__title a:hover {
   text-decoration: underline;
+  color: var(--hover);
 }
 
 .event-card__details {
