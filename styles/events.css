@@ -76,7 +76,7 @@
 }
 
 .event-card__title a {
-  color: var(--carbon);
+  color: var(--charcoal);
   text-decoration: none;
 }
 
@@ -90,7 +90,8 @@
   flex-wrap: wrap;
   gap: 8px;
   margin: 0 0 18px;
-  color: var(--carbon);
+  color: var(--charcoal);
+  font-weight: 600;
 }
 
 /* Reuses the shared .button styles; only its card-specific size and accent
