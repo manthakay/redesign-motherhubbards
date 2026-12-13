@@ -6,7 +6,7 @@
   max-width: 960px;
   margin: 12px auto 28px;
   padding: 28px 16px 36px;
-  border: 3px solid var(--brown) !important;
+  border: 3px solid var(--carbon) !important;
 }
 
 .events-page__intro {
@@ -76,7 +76,7 @@
 }
 
 .event-card__title a {
-  color: var(--brown);
+  color: var(--carbon);
   text-decoration: none;
 }
 
@@ -89,13 +89,7 @@
   flex-wrap: wrap;
   gap: 8px;
   margin: 0 0 18px;
-  color: var(--brown-mid);
-}
-
-.event-card__more {
-  margin-bottom: 28px;
-  color: var(--brown-mid);
-  text-decoration: underline;
+  color: var(--carbon);
 }
 
 /* Reuses the shared .button styles; only its card-specific size and accent
@@ -107,8 +101,8 @@
   width: 160px;
   min-height: 43px;
   margin-top: auto;
-  border-color: var(--brown-mid);
-  background: var(--brown-mid);
+  border-color: var(--carbon);
+  background: var(--pale-blue);
 }
 
 @media (max-width: 800px) {

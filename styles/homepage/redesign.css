@@ -16,7 +16,7 @@
 
 /* Donate card */
 .donate-form {
-  border: 2px solid var(--brown);
+  border: 2px solid var(--carbon);
   background: #ffffff70; 
   padding: 1.25rem;
 }
@@ -29,7 +29,7 @@
   margin: .25rem 0 1rem;
   padding: .5rem;
   font: inherit;
-  border: 2px solid var(--brown);
+  border: 2px solid var(--carbon);
 }
 .donate-form .button { width: 100%; }
 button.button { font: inherit; cursor: pointer; }
@@ -52,9 +52,21 @@ button.button { font: inherit; cursor: pointer; }
   align-items: center; 
 }
 .pantry h2 { text-align: center; }
-.pantry-info { display: flex; justify-content: space-between;  width: 100%; max-width: 800px;  }
-.pantry-info > p { padding-right: 2rem; border-right: 2px solid var(--brown); }
-.pantry-description { max-width: 500px; }
+
+.pantry-info { 
+  display: flex; 
+  justify-content: space-around; 
+  flex-wrap: wrap; 
+  width: 100%; 
+  max-width: 900px;  
+}
+
+.pantry-description {
+   max-width: 500px; 
+   padding-right: 1rem; 
+   border-right: 2px solid var(--charcoal);
+   padding-bottom: 1rem;
+  }
 .hours{
   max-width: 500px;
 }

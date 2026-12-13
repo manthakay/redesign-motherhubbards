@@ -6,13 +6,16 @@
 
 /* ---------- Design tokens (pulled from the Wix theme) ---------- */
 :root {
-  --brown:      #645844;  /* body text, rules */
-  --brown-mid:  #826f52;
-  --tan:        #a69376;
-  --sand:       #d8d1c6;
-  --teal:       #37dddd;  /* links, buttons, accents */
-  --teal-dark:  #2fc4c6;
   --white:      #ffffff;
+  --hover:      #0412AA;
+
+  /* Color palette to try out in future */
+  --light-blue: #A3CFDB;
+  --pale-blue:  #B3E0F3;
+  --charcoal:   #353025;
+  --carbon:     #1B1817;
+  --palm-green: #A2995A;
+
 
   /* The original heading font is a custom Wix upload ("handtimes").
      Swap in your own font here once you pick one for the redesign. */
@@ -36,18 +39,18 @@ body {
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.5;
-  color: var(--brown);
+  color: var(--carbon);
   /* Original used a small tiled image; a flat color works offline */
   background-image: url("../images/hub_background.png");
   background-repeat: repeat;
 }
 
-section { padding: 2rem 0; border-bottom: 1px solid var(--sand); }
+section { padding: 2rem 0; border-bottom: 1px solid var(--charcoal); }
 section:last-child { border-bottom: 0; }
 
 img { max-width: 100%; height: auto; display: block; }
-a { color: var(--brown); }
-a:hover { color: var(--white); }
+a { color: var(--carbon); }
+a:hover { color: var(--hover); }
 
 h1, h2, h3 { font-family: var(--font-heading); font-weight: normal; margin: 0 0 .5em; }
 h2 { font-size: 2rem; }
@@ -78,7 +81,7 @@ h3 { font-size: 1.25rem; }
 
 .header-rule {
   border: 0;
-  border-top: 4px solid var(--brown);
+  border-top: 4px solid var(--palm-green);
   margin: 12px 0 0;
 }
 
@@ -99,15 +102,15 @@ h3 { font-size: 1.25rem; }
   padding: 8px 18px;
   font-family: var(--font-heading);
   font-size: 1.1rem;
-  color: var(--brown);
+  color: var(--carbon);
   text-decoration: none;
 }
 
 .main-nav a:hover,
 .main-nav a[aria-current="page"],
 .main-nav li:focus-within > a {
-  background: var(--brown-mid);
-  color: var(--white);
+  background: var(--pale-blue);
+  color: var(--carbon);
 }
 
 /* Dropdown panel */
@@ -117,7 +120,7 @@ h3 { font-size: 1.25rem; }
   top: 100%;
   left: 0;
   min-width: 100%;
-  background: var(--brown-mid);
+  background: var(--pale-blue);
   z-index: 10;
 }
 
@@ -126,8 +129,8 @@ h3 { font-size: 1.25rem; }
 
 .main-nav li.show ul { display: block; }
 
-.main-nav li ul a { white-space: nowrap; color: var(--white); }
-.main-nav li ul a:hover { background: var(--tan); }
+.main-nav li ul a { white-space: nowrap; color: var(--carbon); }
+.main-nav li ul a:hover { background: var(--light-blue); color: var(--carbon); }
 
 /* ---------- Nav Assets ---------- */
 .dropdownlist { display: none; }
@@ -150,8 +153,21 @@ h3 { font-size: 1.25rem; }
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: rgba(43, 177, 179, .42);
+  /* background: rgba(43, 177, 179, .42); */
+  /* background: var(--pale-blue); */
+  /* background: var(--palm-green); */
+  background: var(--light-blue);
+  color: var(--carbon);
   padding: 16px 0;
+}
+
+.site-footer .button {
+  background: var(--carbon);
+  border: 1px solid var(--carbon);
+  color: var(--white);
+  padding: 8px 24px;
+  text-decoration: none;
+  letter-spacing: .1em;
 }
 
 .footer-grid {
@@ -170,15 +186,15 @@ address { font-style: normal; }
 .button {
   display: inline-block;
   padding: 8px 24px;
-  background: var(--brown);
-  border: 1px solid var(--brown);
-  color: var(--white);
+  background: var(--pale-blue);
+  border: 1px solid var(--carbon);
+  color: var(--carbon);
   text-align: center;
   text-decoration: none;
   letter-spacing: .1em;
   transition: background .2s, color .2s;
 }
-.button:hover { background: var(--white); color: var(--brown); }
+.button:hover { background: var(--white); color: var(--carbon); }
 
 .social { display: flex; gap: 7px; list-style: none; margin: 0; padding: 0; }
 .partner-logo { width: 195px; }
