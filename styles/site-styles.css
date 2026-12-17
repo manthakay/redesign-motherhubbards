@@ -3,6 +3,14 @@
    Site-wide: tokens, base/text styles, header, nav, footer, buttons.
    Load this FIRST; every other file depends on these tokens.
    ========================================================== */
+   .disclaimer {
+    font-size: 1rem;
+    color: var(--carbon);
+    text-align: center;
+    margin: 0;
+    padding: 0.5rem;
+    background-color: var(--pale-blue);
+   }
 
 /* ---------- Design tokens (pulled from the Wix theme) ---------- */
 :root {
